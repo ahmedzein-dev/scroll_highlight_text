@@ -1,3 +1,9 @@
+## 1.0.10
+
+- Fix: demo GIF now displays on pub.dev. The previous 34.8 MB file exceeded pub.dev's
+  10 MB image proxy limit; it is now 5.1 MB at the same visual size.
+- Fix: corrected the README demo image URL.
+
 ## 1.0.5 - 1.0.9
 
 - Update example1.gif.

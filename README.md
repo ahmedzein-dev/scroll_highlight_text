@@ -8,7 +8,7 @@ Here's a quick preview of `ScrollHighlightText` in action:
 
 <p align="center">
   <img 
-    src="https://github.com/AhmedZein1996/scroll_highlight_text/raw/main/assets/example1.gif"
+    src="https://raw.githubusercontent.com/ahmedzein-dev/scroll_highlight_text/main/assets/example1.gif"
     alt="Scroll Highlight Text Demo"
     width="350"
   />
