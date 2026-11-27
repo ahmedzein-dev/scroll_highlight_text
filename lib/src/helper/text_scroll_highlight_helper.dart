@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 import '../highlighted_text_scrollable.dart';
 import '../styling/app_spacing.dart';

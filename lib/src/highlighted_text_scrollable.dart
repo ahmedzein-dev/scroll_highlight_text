@@ -1,3 +1,6 @@
+// Kept on purpose: material_ui has its own Theme/Material types, so switching
+// now would break apps that still use package:flutter/material.dart.
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 import 'package:scroll_highlight_text/src/helper/text_scroll_highlight_helper.dart';
 import 'package:scroll_highlight_text/src/styling/app_spacing.dart';

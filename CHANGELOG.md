@@ -1,3 +1,9 @@
+## 1.0.11
+
+- Fix: restored full pub points on Flutter 3.50+. The `package:flutter/material.dart` imports are kept intentionally
+  (switching to `material_ui` would break apps that still use Flutter's built-in Material) with the new deprecation silenced;
+  the helper now imports `package:flutter/widgets.dart`.
+
 ## 1.0.10
 
 - Fix: demo GIF now displays on pub.dev. The previous 34.8 MB file exceeded pub.dev's
